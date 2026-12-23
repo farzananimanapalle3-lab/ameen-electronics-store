@@ -1,8 +1,10 @@
-/* Add your own Adsterra scripts/IDs here later. No ads are active by default. */
+/* Add Adsterra scripts/IDs after you provide the actual codes. No ads active by default. */
 window.STORE_CONFIG = {
-  smartlinkUrl: "", // Paste your Adsterra Smartlink URL here when ready.
+  smartlinkUrl: "",
   adsterra: {
-    socialBar: "", popunder: "", nativeBanner: "",
-    banners: { 320x50: "", 300x250: "", 728x90: "", 160x600: "" }
+    socialBar: "",
+    popunder: "",
+    nativeBanner: "",
+    banners: { "320x50": "", "300x250": "", "728x90": "", "160x600": "" }
   }
 };
